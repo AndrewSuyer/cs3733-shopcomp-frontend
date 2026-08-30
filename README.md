@@ -1,5 +1,8 @@
 # ShopComp (frontend)
 
+> [!NOTE]
+> This repository is an archive for read-only purposes. The original repository that my team did work on can be found [here](https://github.com/Software-Engineering-Kappa/shopcomp-frontend).
+
 ## How to Deploy to s3
 ### Build the static file
 - `npm run build`
